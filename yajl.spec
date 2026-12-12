@@ -13,6 +13,7 @@ Url:		https://lloyd.github.io/yajl/
 Source0:	http://github.com/lloyd/yajl/tarball/%{name}-%{version}.tar.gz
 BuildRequires:	doxygen
 BuildRequires:	cmake
+BuildRequires:	make
 Requires:	%{libname} = %{EVRD}
 
 %description
