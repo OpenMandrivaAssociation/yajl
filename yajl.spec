@@ -11,6 +11,7 @@ License:	ISC License
 Group:		System/Libraries
 Url:		https://lloyd.github.io/yajl/
 Source0:	http://github.com/lloyd/yajl/tarball/%{name}-%{version}.tar.gz
+Patch0:	yajl-cmake-target-file.patch
 BuildRequires:	doxygen
 BuildRequires:	cmake
 BuildRequires:	make
